@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+     <form action="thank_you.html" method="get" name="registration" >
+     <!-- method="get/post" -->
+     <!-- name -->
+     <label for="name">Name</label>
+     <input type="text" id="name" name="username" placeholder="vishu" required>
+     <br>
+
+     <!-- email -->
+     <label for="email">Email</label>
+     <input type="text" id="email" name="email" value="xyz@gmail.com">
+     <br>
+
+     <!-- phone -->
+     <label for="phone">Phone</label>
+     <input type="text"  id="phone" minlength="10" maxlength="12" name="phone" placeholder="123xxxxx90">
+     <br>
+
+      <!-- Gender -->
+     <label for="gender">male</label>
+     <input type="radio" checked>
+
+     <label for="gender">female</label>
+     <input type="radio">
+     <br>
+    
+     <input type="submit" value="Signup">
+
+    </form>
+</body>
+</html>
