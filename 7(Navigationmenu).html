@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title> Navigation Menu</title>
+    <style>
+        /* Outer border to match the output box */
+        .page-box {
+            border: 1px solid gray;
+            padding: 10px;
+            font-family: "Times New Roman", serif;
+        }
+
+        /* Block element for full-width header */
+        .header {
+            display: block;
+            background-color: lightgray;
+            text-align: center;
+            padding: 15px;
+            margin-bottom: 10px;
+        }
+
+        /* Inline element inside header */
+        .header span {
+            display: inline;
+            color: red;
+        }
+
+        /* Inline-block menu items r1 */
+        .inline-menu a {
+            display: inline-block;
+            background-color: lightblue;
+            padding: 6px 12px;
+            margin: 3px;
+            text-decoration: none;
+            color: black;
+        }
+
+        /* Float menu items r2 */
+        .float-menu a {
+            float: left;
+            background-color: lightgreen;
+            padding: 6px 12px;
+            margin: 3px;
+            text-decoration: none;
+            color: black;
+        }
+
+        /* Clear property to stop elements from overlapping floated items */
+        .clear {
+            clear: both;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page-box">
+        <!-- Header using block and inline -->
+        <div class="header">
+            My <span>Website</span> Navigation
+        </div>
+
+        <!-- Inline-block menu -->
+        <div class="inline-menu">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <!-- Float menu -->
+        <div class="float-menu">
+            <a href="#">Dashboard</a>
+            <a href="#">Profile</a>
+            <a href="#">Messages</a>
+            <a href="#">Logout</a>
+        </div>
+
+        <!-- Clear fix -->
+        <div class="clear"></div>
+    </div>
+    
+    <h4>Student Details</h4>
+        <ul>
+            <li>Vishu Rajput</li>
+            <li>Admission Number: 2026B15410307</li>
+            <li>Section: CSE-DS-3</li>
+        </ul>
+</body>
+</html>
